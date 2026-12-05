@@ -8,9 +8,19 @@ package com.student.questio1;
  *
  * @author PC
  */
-public class Questio1 {
+import java.util.Scanner;
 
+public class Questio1 {
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter a positive number: ");
+        int number = input.nextInt();
+
+        while (number >= 0) {
+            System.out.println(number);
+            number--;
+        }
     }
 }
